@@ -6,6 +6,16 @@ Project Conductor is a Gemini CLI **Agent Skill** that enables **Context-Driven 
 
 Instead of just writing code, Conductor ensures a consistent, high-quality lifecycle for every task: **Context -> Spec & Plan -> Implement**.
 
+> **Note: From Extension to Skill**
+>
+> This repository has been converted from a standard Gemini CLI Extension (using slash commands) to an **Agent Skill** (using natural language).
+>
+> **What changed?**
+> *   **Old way:** You typed `/conductor:newTrack` or `/conductor:implement`.
+> *   **New way:** You just say *"I want to add a new feature"* or *"Implement the login track"*. The agent autonomously decides when to use the Conductor workflow based on your intent.
+>
+> This aligns with the [Agent Skills standard](https://agentskills.io) for more fluid, agentic interactions.
+
 ## Features
 
 - **Plan before you build**: Create specs and plans that guide the agent for new and existing codebases.
@@ -36,7 +46,7 @@ This is an Agent Skill for the Gemini CLI. To install it:
 
 ## Usage
 
-Unlike extensions which use slash commands (e.g., `/setup`), Skills are activated by **natural language** when the agent detects a relevant intent.
+Unlike extensions which required specific slash commands, Skills are activated by **natural language** when the agent detects a relevant intent.
 
 ### 1. Set Up the Project
 **Say:** *"Set up this project using conductor"* or *"Initialize the conductor workflow."*
